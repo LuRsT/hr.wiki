@@ -75,3 +75,4 @@ choice, check them out:
 * https://github.com/djmattyg007/hr (C) (takes integer argument for number of lines, rather than allowing choice of characters)
 * https://github.com/lurst/hr.jl (Julia)
 * https://github.com/chilicuil/shundle-plugins/blob/master/aliazator/aliases/default/general.aliases#L21 (Posix sh alias)
+* https://github.com/hasit/gohr (Go)
