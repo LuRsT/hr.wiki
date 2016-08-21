@@ -76,3 +76,4 @@ choice, check them out:
 * https://github.com/lurst/hr.jl (Julia)
 * https://github.com/chilicuil/shundle-plugins/blob/master/aliazator/aliases/default/general.aliases#L21 (Posix sh alias)
 * https://github.com/hasit/gohr (Go)
+* https://github.com/xuchunyang/hr.sml (Standard ML)
