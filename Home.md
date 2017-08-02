@@ -74,3 +74,5 @@ choice, check them out:
 * https://github.com/chilicuil/shundle-plugins/blob/master/aliazator/aliases/default/general.aliases#L21 (Posix sh alias)
 * https://github.com/hasit/gohr (Go)
 * https://github.com/xuchunyang/hr.sml (Standard ML)
+* https://grayson.sh/blog/some-alternatives-to-hr (Article discussing ways of improving the performance of `hr`)
+* https://redd.it/6qvwlg (Discussion about the article above)
