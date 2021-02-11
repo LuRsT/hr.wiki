@@ -76,5 +76,6 @@ choice, check them out:
 * https://github.com/sashka/hr (Go) (Treats multi-byte symbols properly)
 * https://github.com/xuchunyang/hr.sml (Standard ML)
 * https://github.com/etiennebatise/hr-rs (Rust)
+* https://github.com/planet36/dotfiles/blob/master/link/.config/fish/functions/hr.fish (fish shell)
 * https://grayson.sh/blogs/some-alternatives-to-hr (Article discussing ways of improving the performance of `hr`)
 * https://redd.it/6qvwlg (Discussion about the article above)
