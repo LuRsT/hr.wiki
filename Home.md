@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 A horizontal ruler for your terminal
 
 Tired of not finding things in your terminal because there's a lot of logs and
