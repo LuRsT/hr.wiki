@@ -65,7 +65,7 @@ Don't like bash? Don't worry, some developers made `hr` in their language of
 choice, check them out:
 
 * https://github.com/jaredsohn/hr (Javascript/node.js)
-* https://github.com/euangoddard/hr.py (Python)
+* https://github.com/tddschn/hr-tddschn (Python 2 and 3, fork of hr.py)
 * https://github.com/ivantsepp/hr (Ruby)
 * https://github.com/bit-shift/hr-hs (Haskell)
 * https://github.com/xuxiaodong/hr (Perl)
